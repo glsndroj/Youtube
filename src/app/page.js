@@ -1,11 +1,12 @@
-import { Navbar } from "./Components/Navbar";
-import { Sidebar } from "./Components/Sidebar";
+import { Navbar } from "../Components/Navbar";
+import { Sidebar } from "../Components/Sidebar";
 
 export default function Home() {
   return (
     <div>
       <Navbar />
       <Sidebar />
+      {/* <Filter Description ="All" /> */}
     </div>
   );
 }

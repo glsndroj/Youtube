@@ -1,16 +1,10 @@
 import { Balloon } from "../../Components/Balloon";
-const colors = [
-  { color: "red" },
-  { color: "green" },
-  { color: "purple" },
-  { color: "yellow" },
-  { color: "pink" },
-];
+const colorthemes = ["red", "green", "yellow", "pink", "orange"];
 export default function Home() {
   return (
     <div className="flex justify-center mt-[200px]">
-      {colors.map((color) => {
-        return <Balloon> </Balloon>;
+      {colorthemes.map((colortheme) => {
+        return <Balloon color={colortheme}> </Balloon>;
       })}
     </div>
   );

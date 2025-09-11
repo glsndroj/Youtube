@@ -1,8 +1,8 @@
-import { Navbar } from "../Components/Navbar";
+import { Exercise } from "../Components/Exercise";
 export default function Home() {
   return (
     <div>
-      <Navbar />
+      <Exercise />
     </div>
   );
 }

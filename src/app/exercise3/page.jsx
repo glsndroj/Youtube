@@ -1,6 +1,7 @@
 "use client";
 // bg color
 import { useState } from "react";
+import { Exercise3 } from "./_components/exercise3";
 
 export default function Home() {
   const [color, setColor] = useState("");
@@ -11,20 +12,23 @@ export default function Home() {
   const red = () => {
     setColor("red");
   };
+  const yellow = () => {
+    setColor("yellow");
+  };
+  const blue = () => {
+    setColor("blue");
+  };
+  const purple = () => {
+    setColor("purple");
+  };
   return (
-    <div className="flex flex-col items-center mt-[500px] gap-2">
-      <div className=" border-2 rounded-md w-[200px] h-[55px] flex items-center justify-center" style={{backgroundColor:color }}></div>
-      <div className="btnContainer flex gap-5">
-        <button
-          onClick={green}
-          className="name bg-amber-600 px-4 py-2 rounded-md cursor-pointer active:bg-amber-800"
-        >
-          Green
-        </button>
-        <button onClick={red} className="name bg-amber-600 px-4 py-2 rounded-md cursor-pointer active:bg-amber-800">
-          Red
-        </button>
-      </div>
-    </div>
+    <Exercise3
+      color={color}
+      green={green}
+      red={red}
+      yellow={yellow}
+      blue={blue}
+      purple={purple}
+    />
   );
 }

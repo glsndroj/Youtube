@@ -1,4 +1,4 @@
-import { Balloon } from "../../Components/Balloon";
+import { Balloon } from "../../components/Balloon";
 const colorthemes = [
   {
     maincolor: "red",
